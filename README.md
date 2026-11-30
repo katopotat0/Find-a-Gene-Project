@@ -1,6 +1,5 @@
 # Novel GAA - like protein: Find-a-Gene analysis in Homo sapiens
 
-] **Template:** replace every item in angle brackets `[ ]`, then delete this line. See [GETTING_STARTED.md](GETTING_STARTED.md) for how to add files.
 
 BIFX-550 Computational Functional Genomics, Hood College, Fall 2026
 Author: Kate Kruczynski (Katopotat0)
@@ -18,9 +17,8 @@ This repository contains the needed files, methods, and final results for a proj
 | Novel candidate |  unnamed protein product; chromosome 10; locus_tag="PSELIMO101_LOCUS3883"; 1040 aa |
 | Source organism | Pseudaplemonus limonii |
 | Source nucleotide record | CAR8053950.1  |
-| Novelty evidence | [BLASTp top hit in nr: Predicted annotation, 407/853(48%)% identity, 0.0 E-value] |
-| Structure prediction | [Tool; mean pLDDT or QMEAN] |
-| Closest PDB entry | [PDB ID] |
+| Novelty evidence | ["unnamed protein product", recently sequenced organism, The coverage score is 92%, E-value 0.0, and percent identity is 46.37%. |
+| Structure prediction | [Alphafold; mean pLDDT or QMEAN] |
 
 ## Repository structure
 
@@ -74,7 +72,7 @@ Inputs are in `data/`. Every step, with its tool, version or access date, parame
 
 ## Use of AI tools
 
-[Name any AI tool that contributed materially and describe how, or write "None."]
+[Google Gemini was used to find some relevant research articles. InterLableGO is a protein language model which was used to predict the novel protein's function]
 
 ## References
 
