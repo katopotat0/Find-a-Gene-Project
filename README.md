@@ -17,8 +17,8 @@ This repository contains the needed files, methods, and final results for a proj
 | Novel candidate |  unnamed protein product; chromosome 10; locus_tag="PSELIMO101_LOCUS3883"; 1040 aa |
 | Source organism | Pseudaplemonus limonii |
 | Source nucleotide record | CAR8053950.1  |
-| Novelty evidence | ["unnamed protein product", recently sequenced organism, The coverage score is 92%, E-value 0.0, and percent identity is 46.37%. |
-| Structure prediction | [Alphafold; mean pLDDT or QMEAN] |
+| Novelty evidence | "unnamed protein product", recently sequenced organism, The coverage score is 92%, E-value 0.0, and percent identity is 46.37%. |
+| Structure prediction | Alphafold; pTM 0.85, plDDT > 90 for majority of structure |
 
 ## Repository structure
 
@@ -54,7 +54,7 @@ Tool versions, access dates, and parameters for every step are recorded in [scri
 ## Key results
 
 ### Novelty
-[What the BLASTp search against nr returned and why the candidate counts as novel.]
+"unnamed protein product", recently sequenced organism, The coverage score is 92%, E-value 0.0, and percent identity is 46.37%.
 
 ### Alignment and phylogeny
 The Lavender Weevil gene shares the highly conserved WIDMNE motif with human GAA. 
@@ -64,7 +64,7 @@ Alphafold Model - pTM = 0.85, plDDT > 90 for majority of structure.
 
 ## Limitations and next steps
 
-[What the evidence cannot show, and what you would test next.]
+The analyses presented here are all computationally predicted. The relationships, structures, and functions are likely based on similar confirmed analyses, but experimentation is needed to confirm their accuracy.
 
 ## Reproducing this analysis
 
