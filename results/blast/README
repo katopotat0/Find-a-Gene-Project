@@ -1,5 +1,6 @@
 
-| File Name | File Type | Step Used | Role in Analysis |
+
+| File Name | File Type | Step Used | Role in Your Analysis |
 | :--- | :--- | :--- | :--- |
 | `CAR8053950.1 unnamed weevil protein.fasta` | Individual FASTA (`.fasta`) | **Step 1:** Prepare & Align Sequences | Raw individual protein sequence (unnamed weevil) imported into the alignment editor. |
 | `NP_001126384.1 orangatan.fasta` | Individual FASTA (`.fasta`) | **Step 1:** Prepare & Align Sequences | Raw individual protein sequence (orangutan) imported into the alignment editor. |
