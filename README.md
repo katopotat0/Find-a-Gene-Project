@@ -57,7 +57,7 @@ Tool versions, access dates, and parameters for every step are recorded in [scri
 "unnamed protein product", recently sequenced organism, The coverage score is 92%, E-value 0.0, and percent identity is 46.37%.
 
 ### Alignment and phylogeny
-The Lavender Weevil gene shares the highly conserved WIDMNE motif with human GAA. 
+The Lavender Weevil gene shares the highly conserved WIDMNE motif with human GAA, but does not share the P-Type (Trefoil) Domain Sequence. Several homologs of both human GAA and the Lavender Weevil gene were used to create an alignment and phylogenetic tree.
 
 ### Structure
 Alphafold Model - pTM = 0.85, plDDT > 90 for majority of structure.
@@ -72,7 +72,7 @@ Inputs are in `data/`. Every step, with its tool, version or access date, parame
 
 ## Use of AI tools
 
-[Google Gemini was used to find some relevant research articles. InterLableGO is a protein language model which was used to predict the novel protein's function]
+[Google Gemini was used to find some relevant research articles and format README tables. InterLableGO is a protein language model which was used to predict the novel protein's function]
 
 ## References
 
@@ -85,3 +85,5 @@ unnamed protein product [Pseudaplemonus limonii] [Internet]. Bethesda (MD): Nati
 Dohmen, E., Klasberg, S., Bornberg‐Bauer, E., Perrey, S. W., & Kemena, C. (2020). The modular nature of protein evolution: domain rearrangement rates across eukaryotic life. BMC Evolutionary Biology, 20(1), 30. https://doi.org/10.1186/s12862-020-1591-0
 
 Kaur, J., Sharma, A., Sharma, M., Manhas, R. K., Kaur, S., & Kaur, A. (2019). Effect of α-glycosidase inhibitors from endophytic fungus Alternaria destruens on survival and development of insect pest Spodoptera litura Fab. and fungal phytopathogens. Scientific Reports, 9(1), 11400. https://doi.org/10.1038/s41598-019-47838-6
+
+Deming, D., Lee, K., McSherry, T., Wei, R. R., Edmunds, T., & Garman, S. C. (2017). The molecular basis for Pompe disease revealed by the structure of human acid α-glucosidase [Preprint]. bioRxiv. https://doi.org/10.1101/212837
