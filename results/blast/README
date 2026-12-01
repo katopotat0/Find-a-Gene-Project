@@ -1,5 +1,5 @@
 
-| File Name | File Type | Step Used | Role in Your Analysis |
+| File Name | File Type | Step Used | Role in Analysis |
 | :--- | :--- | :--- | :--- |
 | `CAR8053950.1 unnamed weevil protein.fasta` | Individual FASTA (`.fasta`) | **Step 1:** Prepare & Align Sequences | Raw individual protein sequence (unnamed weevil) imported into the alignment editor. |
 | `NP_001126384.1 orangatan.fasta` | Individual FASTA (`.fasta`) | **Step 1:** Prepare & Align Sequences | Raw individual protein sequence (orangutan) imported into the alignment editor. |
@@ -12,5 +12,6 @@
 | `XP_076060540.1- Japanese Mantis Shrimp.fasta` | Individual FASTA (`.fasta`) | **Step 1:** Prepare & Align Sequences | Raw individual protein sequence (Japanese mantis shrimp) imported into the alignment editor. |
 | `XP_080886421.1 bat.fasta` | Individual FASTA (`.fasta`) | **Step 1:** Prepare & Align Sequences | Raw individual protein sequence (bat) imported into the alignment editor. |
 | `unaligned fastas.fas` | Multi-FASTA (`.fas`) | **Step 1:** Prepare & Align Sequences | Combined file containing all 10 unaligned sequences together, ready to be aligned in MEGA via Muscle/ClustalW. |
+
 
 
