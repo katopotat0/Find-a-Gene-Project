@@ -31,7 +31,6 @@ Sequences in FASTA format, the inputs for every later step.
                      
 | `msa_input.fasta` | All sequences used in the alignment (Step 5) |
 
-List the sequences in `msa_input.fasta` with their accessions:
 
 | Name | Species | Accession |
 |---|---|---|
